@@ -19,19 +19,6 @@ welcome to the KYPS75 repository. this is a scratch-built 75% mechanical keyboar
 ![case_2](images/case_3.png)
 **Onshape Link:**https://cad.onshape.com/documents/1824477c31c8a1422ed197bb/w/2bf0ef04c5154a471a659c80/e/6f7b1d6ca6a03ca09462a7d1
 
-## Bill of Materials (BOM)
-
-| Component | Description / Spec | Quantity | Estimated Cost ($) |
-| :--- | :--- | :--- | :--- |
-| Custom PCB | 75% Layout Scratch-Built PCB | 1 | $15.00 |
-| 3D Case | Custom Printed Case (PLA) | 1 | $10.00 |
-| Mechanical Switches | MX-Style Mechanical Switches | 82 | $18.00 |
-| Rotary Encoders | EC11 Rotary Encoders with Push Switch | 2 | $2.50 |
-| OLED Display | 0.91" 128x32 I2C OLED Module | 1 | $3.00 |
-| Diodes & SMD | 1N4148 Diodes & SMD Resistors/Caps | 1 Set | $3.50 |
-| Keycaps | OEM Profile Keycap Set | 1 | $12.00 |
-| **Total** | | | **~$54.00** |
-
 ## How to Assemble
 
 1. **PCB SMT Component Soldering:** Solder all surface-mount components (diodes, resistors, capacitors, OLED headers, rotary encoder pins, and controller MCU/sockets) onto the custom PCB.
