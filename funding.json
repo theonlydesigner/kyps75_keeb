@@ -1,0 +1,60 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "theonlydesigner",
+    "email": "prathamwebdesign@gmail.com",
+    "description": "An independent student developer passionate about electronics, PCB design, embedded systems and open-source hardware.",
+    "webpageUrl": {
+      "url": "https://github.com/theonlydesigner"
+    }
+  },
+  "projects": [
+    {
+      "guid": "kyps75",
+      "name": "KYPS75",
+      "description": "A custom 75% mechanical keyboard featuring a scratch-built PCB, dual rotary encoders, an OLED display and a custom 3D-printed enclosure. The hardware designs are openly licensed to help enthusiasts learn, reproduce and modify the keyboard. The firmware is not covered by the hardware license.",
+      "webpageUrl": {
+        "url": "https://github.com/theonlydesigner/kyps75_keeb"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/theonlydesigner/kyps75_keeb"
+      },
+      "licenses": [
+        "spdx:CERN-OHL-S-2.0"
+      ],
+      "tags": [
+        "open-hardware",
+        "mechanical-keyboard",
+        "electronics",
+        "embedded-systems",
+        "pcb-design"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "direct-contact",
+        "type": "other",
+        "description": "Contact the maintainer to arrange an eligible payment method."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "prototype-development",
+        "status": "active",
+        "name": "KYPS75 Prototype Development",
+        "description": "Funding is requested to manufacture, assemble and test the first physical prototype. Expenses include PCB fabrication, electronic components, mechanical switches, keycaps, enclosure manufacturing and shipping. Milestone 1: Procure components and manufacture the PCB and enclosure. Milestone 2: Assemble and electrically test the keyboard. Milestone 3: Complete firmware configuration and functional testing. Milestone 4: Publish updated hardware designs, assembly documentation and testing results.",
+        "amount": 226,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "direct-contact"
+        ]
+      }
+    ]
+  }
+}
